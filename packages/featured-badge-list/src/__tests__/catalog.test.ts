@@ -24,8 +24,8 @@ describe('FEATURED_BADGE_CATALOG', () => {
     expect(FEATURED_BADGE_IDS).toEqual(FEATURED_BADGE_CATALOG.map(badge => badge.id));
   });
 
-  it('keeps all 28 LaunchHub badgeRequired catalog members', () => {
-    expect(FEATURED_BADGE_CATALOG).toHaveLength(28);
+  it('keeps all 64 LaunchHub badgeRequired catalog members', () => {
+    expect(FEATURED_BADGE_CATALOG).toHaveLength(64);
   });
 
   it('includes LaunchHub badgeRequired providers with known public assets', () => {
@@ -37,7 +37,7 @@ describe('FEATURED_BADGE_CATALOG', () => {
   });
 
   it('marks missing-official-asset rows with usesDefaultBadgeImage', () => {
-    expect(DEFAULT_BADGE_IMAGE_IDS).toHaveLength(14);
+    expect(DEFAULT_BADGE_IMAGE_IDS).toHaveLength(52);
     for (const id of DEFAULT_BADGE_IMAGE_IDS) {
       expect(getFeaturedBadge(id)?.usesDefaultBadgeImage).toBe(true);
     }
@@ -56,15 +56,15 @@ describe('FEATURED_BADGE_CATALOG', () => {
 });
 
 describe('resolveFeaturedBadges', () => {
-  it('renders the full catalog when nothing is selected (all 28)', () => {
+  it('renders the full catalog when nothing is selected (all 64)', () => {
     const resolved = resolveFeaturedBadges();
-    expect(resolved).toHaveLength(28);
+    expect(resolved).toHaveLength(64);
     expect(resolved.map(badge => badge.id)).toEqual([...FEATURED_BADGE_IDS]);
   });
 
   it('supplies the neutral fallback image for DEFAULT_BADGE_IMAGE_IDS', () => {
     const resolved = resolveFeaturedBadges({ ids: DEFAULT_BADGE_IMAGE_IDS });
-    expect(resolved).toHaveLength(14);
+    expect(resolved).toHaveLength(52);
     for (const badge of resolved) {
       expect(badge.src).toBe(DEFAULT_FEATURED_BADGE_IMAGE_SRC);
       expect(badge.src.startsWith('data:image/svg+xml')).toBe(true);
