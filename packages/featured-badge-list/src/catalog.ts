@@ -24,14 +24,6 @@ import {
  */
 export const FEATURED_BADGE_CATALOG = [
   {
-    id: "earlyhunt",
-    href: "https://earlyhunt.com/",
-    src: "https://earlyhunt.com/badges/earlyhunt-badge-light.svg",
-    alt: "Featured on EarlyHunt",
-    width: 190,
-    height: 58,
-  },
-  {
     id: "fazier",
     href: "https://fazier.com/",
     src: "https://fazier.com/api/v1/public/badges/launch_badges.svg?badge_type=launched&theme=light",
@@ -70,14 +62,6 @@ export const FEATURED_BADGE_CATALOG = [
     alt: "Featured on ufind.best",
     width: 150,
     height: 44,
-  },
-  {
-    id: "indiehunt",
-    href: "https://indiehunt.io/",
-    src: "https://indiehunt.io/badges/indiehunt-badge-light.svg",
-    alt: "Featured on IndieHunt",
-    width: 200,
-    height: 58,
   },
   {
     id: "launchbuff",
@@ -206,16 +190,6 @@ export const FEATURED_BADGE_CATALOG = [
     usesDefaultBadgeImage: true,
   },
   {
-    id: "hunt0",
-    href: "https://hunt0.com/",
-    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
-    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
-    alt: "Directory link: Hunt0 (generic badge)",
-    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
-    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
-    usesDefaultBadgeImage: true,
-  },
-  {
     id: "mossai",
     href: "https://mossai.org/",
     // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
@@ -275,6 +249,396 @@ export const FEATURED_BADGE_CATALOG = [
     height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
     usesDefaultBadgeImage: true,
   },
+  {
+    id: "600tools",
+    href: "https://600.tools/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: 600.tools (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "aidreamhub",
+    href: "https://aidreamhub.com/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: AI Dream Hub (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "aifinderplus",
+    href: "https://aifinderplus.com/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: AI Finder Plus (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "aijet",
+    href: "https://aijet.cc/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: AI Jet (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "aitooltrek",
+    href: "https://aitooltrek.com/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: AI Tool Trek (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "aiboom",
+    href: "https://aiboom.tools/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: AIBoom Tools (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "aihubs",
+    href: "https://aihubs.ai/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: AIHubs (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "allthedles",
+    href: "https://allthedles.com/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: All The DLEs (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "awesometools",
+    href: "https://awesome.tools/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: Awesome.tools (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "bestserp",
+    href: "https://best.serp.co/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: Best SERP (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "bestsky",
+    href: "https://bestsky.tools/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: BestSky Tools (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "dayslaunch",
+    href: "https://dayslaunch.com/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: DaysLaunch (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "devhub",
+    href: "https://devhub.best/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: DevHub.best (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "dofollowtools",
+    href: "https://dofollow.tools/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: Dofollow.tools (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "fwfw",
+    href: "https://fwfw.app/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: FWFW (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "hotools",
+    href: "https://hotools.com/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: HoTools (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "justdirectory",
+    href: "https://justdirectory.org/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: Just Directory (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "justsimple",
+    href: "https://justsimple.tools/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: Just Simple Tools (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "launchstreak",
+    href: "https://launchstreak.dev/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: Launch Streak (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "launchator",
+    href: "https://launchator.com/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: Launchator (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "launchitfast",
+    href: "https://launchit.fast/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: Launchit.fast (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "launchtory",
+    href: "https://launchtory.com/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: Launchtory (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "listyourproject",
+    href: "https://listyourproject.com/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: List Your Project (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "magicbox",
+    href: "https://magicbox.tools/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: MagicBox Tools (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "makeitlast",
+    href: "https://makeitla.st/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: Makeitla.st (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "mf8",
+    href: "https://mf8.biz/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: MF8 (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "newtool",
+    href: "https://newtool.site/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: NewTool.site (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "popwebtools",
+    href: "https://popwebtools.com/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: Pop Web Tools (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "productwatch",
+    href: "https://productwatch.io/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: ProductWatch (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "saascity",
+    href: "https://saascity.io/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: SaaS City (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "saasgrow",
+    href: "https://saasgrow.app/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: SaaS Grow (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "saastool",
+    href: "https://saastool.site/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: SaaS Tool (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "scrolllaunch",
+    href: "https://scrolllaunch.com/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: ScrollLaunch (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "startuptrusted",
+    href: "https://startuptrusted.com/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: Startup Trusted (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "thefreesite",
+    href: "https://thefreesite.com/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: The Free Site (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "toolrain",
+    href: "https://toolrain.com/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: ToolRain (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "toolsnetwork",
+    href: "https://toolsnetwork.co/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: Tools Network (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "uiuxdeck",
+    href: "https://uiuxdeck.com/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: UI UX Deck (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
+  {
+    id: "weekhack",
+    href: "https://weekhack.com/",
+    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
+    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
+    alt: "Directory link: WeekHack (generic badge)",
+    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
+    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
+    usesDefaultBadgeImage: true,
+  },
 ] as const satisfies FeaturedBadgeCatalog;
 
 export type FeaturedBadgeId = (typeof FEATURED_BADGE_CATALOG)[number]['id'];
@@ -288,7 +652,6 @@ export const FEATURED_BADGE_IDS: readonly FeaturedBadgeId[] = FEATURED_BADGE_CAT
  * Prefer ids with verified official badge assets for the common footer set.
  */
 export const DEFAULT_FEATURED_BADGE_IDS = [
-  "earlyhunt",
   "fazier",
   "neeed",
   "twelve",
