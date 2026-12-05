@@ -25,7 +25,6 @@ export {
   peerpushListing,
   scoutforgeListing,
   trylaunchListing,
-  ufindListing,
 } from './listing-badges';
 export {
   FEATURED_BADGE_PROVIDER_NOTES,

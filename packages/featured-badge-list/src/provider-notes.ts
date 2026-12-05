@@ -32,7 +32,7 @@ export type FeaturedBadgeProviderNote = {
 };
 
 export const FEATURED_BADGE_PROVIDER_NOTES = [
-  {
+{
     id: "fazier",
     name: "Fazier",
     site: "https://fazier.com/",
@@ -43,7 +43,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     listingNote:
       "LaunchHub marks `homepageBadgeRequired: true` for the free path.",
   },
-  {
+{
     id: "neeed",
     name: "Neeed Directory",
     site: "https://neeed.directory",
@@ -51,7 +51,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     onSite: "badge_required: yes — Neeed Directory badge / footer link",
     variants: "Official dark asset also exists at `/badges/neeed-badge-dark.svg` (override `src`).",
   },
-  {
+{
     id: "twelve",
     name: "Twelve Tools",
     site: "https://twelve.tools",
@@ -60,7 +60,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
       "Free listing with badge can go live the same day. Live Visit outbound observed as rel=noopener (no nofollow/ugc) on 2026-11-15 BoreGame listing.",
     variants: "Dark badge: `https://twelve.tools/badge0-dark.svg`.",
   },
-  {
+{
     id: "turbo0",
     name: "Turbo0",
     site: "https://turbo0.com/",
@@ -70,30 +70,14 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     listingNote:
       "Present in LaunchHub low-score skip list; still badge-required for its free path.",
   },
-  {
-    id: "ufind",
-    name: "Ufind.best",
-    site: "https://ufind.best/",
-    requirement: "required-for-free",
-    onSite:
-      "Free launches require a ufind.best badge/backlink for the launch week (badge verified 2026-11-15). Queued listing outbound was rel=nofollow noopener noreferrer. Official terms: stays nofollow unless top 3 for lifetime dofollow; Premium $19 skips badge and guarantees lifetime dofollow. Confirmed 2026-11-15.",
-    variants: "Dark badge: `https://ufind.best/badges/ufind-best-badge-dark.svg`.",
-  },
-  {
+{
     id: "launchbuff",
     name: "LaunchBuff",
     site: "https://launchbuff.com/",
     requirement: "required-for-free",
     onSite: "Free path requires an on-site badge/backlink (LaunchHub `badgeRequired`).",
   },
-  {
-    id: "launchigniter",
-    name: "LaunchIgniter",
-    site: "https://launchigniter.com/",
-    requirement: "required-for-free",
-    onSite: "Free path requires an on-site badge/backlink (LaunchHub `badgeRequired`).",
-  },
-  {
+{
     id: "lovableapp",
     name: "Lovable APP",
     site: "https://lovableapp.org/",
@@ -103,7 +87,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     listingNote:
       "LaunchHub marks `homepageBadgeRequired: true` for the free path.",
   },
-  {
+{
     id: "startupfame",
     name: "Startup Fame",
     site: "https://startupfa.me/",
@@ -112,14 +96,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     listingNote:
       "LaunchHub marks `homepageBadgeRequired: true` for the free path.",
   },
-  {
-    id: "startupfast",
-    name: "Startupfa",
-    site: "https://startupfa.st/",
-    requirement: "required-for-free",
-    onSite: "Free path requires an on-site badge/backlink (LaunchHub `badgeRequired`).",
-  },
-  {
+{
     id: "sumodir",
     name: "SumoDir",
     site: "https://sumodir.com/",
@@ -127,7 +104,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     onSite:
       "Two different links: (1) Free listing requires you to place a site badge and a dofollow backlink to SumoDir on your homepage or footer, verified before the form. (2) Official Free plan copy promises 1 dofollow listing link from SumoDir to your product — that is the directory outbound listing attribute, not the required on-site backlink. Premium $15 skips the on-site badge. As of 2026-11-10; source: boregame-14d/evidence/sumodir-note.txt.",
   },
-  {
+{
     id: "yodirectory",
     name: "yo.directory",
     site: "https://yo.directory/",
@@ -136,7 +113,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
       "Free plan requires a live website backlink to yo.directory (the listing stays live while the link stays live). Dofollow of that backlink and of the listing link is unconfirmed. Basic $19 / Pro $19/mo skip the backlink. As of 2026-11-10; source: hackeryoutube-14d/evidence/yo-directory-note.txt.",
     variants: "Light: `/badges/yo-directory-featured-light.svg` (also aliased at `/badge.svg`). Dark: `/badges/yo-directory-featured-dark.svg`.",
   },
-  {
+{
     id: "aijustbetter",
     name: "AI Just Better",
     site: "https://aijustbetter.com/",
@@ -146,7 +123,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.aijustbetter.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "basedtools",
     name: "Basedtools",
     site: "https://basedtools.ai/",
@@ -156,7 +133,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.basedtools.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "dangai",
     name: "Dang AI",
     site: "https://dang.ai/",
@@ -166,7 +143,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.dangai.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "dokeyai",
     name: "DokeyAI",
     site: "https://dokeyai.com/",
@@ -176,7 +153,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.dokeyai.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "findalternative",
     name: "FindAlternative",
     site: "https://findalternative.to/",
@@ -186,7 +163,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.findalternative.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "firstlook",
     name: "Firstlook",
     site: "https://firstlook.tools/",
@@ -196,7 +173,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.firstlook.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "gets",
     name: "Gets",
     site: "https://gets.tools/",
@@ -206,7 +183,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.gets.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "mossai",
     name: "MossAI",
     site: "https://mossai.org/",
@@ -216,29 +193,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.mossai.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
-    id: "productfame",
-    name: "ProductFame",
-    site: "https://productfame.com/",
-    requirement: "required-for-free",
-    onSite:
-      "LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Override `src` with a verified directory asset when you have one.",
-    supplyYourself:
-      "`overrides.productfame.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
-    listingNote:
-      "Present in LaunchHub low-score skip list; still badge-required for its free path.",
-  },
-  {
-    id: "tinyhunt",
-    name: "Tinyhunt",
-    site: "https://tinyhunt.dev/",
-    requirement: "required-for-free",
-    onSite:
-      "LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Override `src` with a verified directory asset when you have one.",
-    supplyYourself:
-      "`overrides.tinyhunt.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
-  },
-  {
+{
     id: "tooldirs",
     name: "Tooldirs",
     site: "https://tooldirs.com/",
@@ -248,17 +203,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.tooldirs.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
-    id: "toolpilot",
-    name: "Toolpilot",
-    site: "https://toolpilot.ai/",
-    requirement: "required-for-free",
-    onSite:
-      "LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Override `src` with a verified directory asset when you have one.",
-    supplyYourself:
-      "`overrides.toolpilot.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
-  },
-  {
+{
     id: "topaihubs",
     name: "Topaihubs",
     site: "https://topaihubs.com/",
@@ -268,17 +213,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.topaihubs.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
-    id: "600tools",
-    name: "600.tools",
-    site: "https://600.tools/",
-    requirement: "required-for-free",
-    onSite:
-      "LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Override `src` with a verified directory asset when you have one.",
-    supplyYourself:
-      "`overrides.600tools.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
-  },
-  {
+{
     id: "aidreamhub",
     name: "AI Dream Hub",
     site: "https://aidreamhub.com/",
@@ -288,7 +223,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.aidreamhub.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "aifinderplus",
     name: "AI Finder Plus",
     site: "https://aifinderplus.com/",
@@ -298,7 +233,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.aifinderplus.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "aijet",
     name: "AI Jet",
     site: "https://aijet.cc/",
@@ -307,17 +242,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.aijet.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
-    id: "aitooltrek",
-    name: "AI Tool Trek",
-    site: "https://aitooltrek.com/",
-    requirement: "required-for-free",
-    onSite:
-      "LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Override `src` with a verified directory asset when you have one.",
-    supplyYourself:
-      "`overrides.aitooltrek.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
-  },
-  {
+{
     id: "aiboom",
     name: "AIBoom Tools",
     site: "https://aiboom.tools/",
@@ -327,7 +252,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.aiboom.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "aihubs",
     name: "AIHubs",
     site: "https://aihubs.ai/",
@@ -337,7 +262,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.aihubs.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "allthedles",
     name: "All The DLEs",
     site: "https://allthedles.com/",
@@ -349,7 +274,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     listingNote:
       "Present in LaunchHub low-score skip list; still badge-required for its free path.",
   },
-  {
+{
     id: "awesometools",
     name: "Awesome.tools",
     site: "https://awesome.tools/",
@@ -359,7 +284,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.awesometools.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "bestserp",
     name: "Best SERP",
     site: "https://best.serp.co/",
@@ -369,7 +294,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.bestserp.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "bestsky",
     name: "BestSky Tools",
     site: "https://bestsky.tools/",
@@ -379,7 +304,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.bestsky.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "dayslaunch",
     name: "DaysLaunch",
     site: "https://dayslaunch.com/",
@@ -389,7 +314,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.dayslaunch.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "devhub",
     name: "DevHub.best",
     site: "https://devhub.best/",
@@ -399,7 +324,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.devhub.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "dofollowtools",
     name: "Dofollow.tools",
     site: "https://dofollow.tools/",
@@ -409,7 +334,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.dofollowtools.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "fwfw",
     name: "FWFW",
     site: "https://fwfw.app/",
@@ -419,7 +344,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.fwfw.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "hotools",
     name: "HoTools",
     site: "https://hotools.com/",
@@ -429,7 +354,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.hotools.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "justdirectory",
     name: "Just Directory",
     site: "https://justdirectory.org/",
@@ -441,17 +366,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     listingNote:
       "Present in LaunchHub low-score skip list; still badge-required for its free path.",
   },
-  {
-    id: "justsimple",
-    name: "Just Simple Tools",
-    site: "https://justsimple.tools/",
-    requirement: "required-for-free",
-    onSite:
-      "LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Override `src` with a verified directory asset when you have one.",
-    supplyYourself:
-      "`overrides.justsimple.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
-  },
-  {
+{
     id: "launchstreak",
     name: "Launch Streak",
     site: "https://launchstreak.dev/",
@@ -461,7 +376,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.launchstreak.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "launchator",
     name: "Launchator",
     site: "https://launchator.com/",
@@ -471,7 +386,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.launchator.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "launchitfast",
     name: "Launchit.fast",
     site: "https://launchit.fast/",
@@ -481,7 +396,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.launchitfast.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "launchtory",
     name: "Launchtory",
     site: "https://launchtory.com/",
@@ -491,7 +406,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.launchtory.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "listyourproject",
     name: "List Your Project",
     site: "https://listyourproject.com/",
@@ -501,7 +416,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.listyourproject.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "magicbox",
     name: "MagicBox Tools",
     site: "https://magicbox.tools/",
@@ -511,7 +426,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.magicbox.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "makeitlast",
     name: "Makeitla.st",
     site: "https://makeitla.st/",
@@ -521,7 +436,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.makeitlast.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "mf8",
     name: "MF8",
     site: "https://mf8.biz/",
@@ -531,17 +446,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.mf8.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
-    id: "newtool",
-    name: "NewTool.site",
-    site: "https://newtool.site/",
-    requirement: "required-for-free",
-    onSite:
-      "LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Override `src` with a verified directory asset when you have one.",
-    supplyYourself:
-      "`overrides.newtool.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
-  },
-  {
+{
     id: "popwebtools",
     name: "Pop Web Tools",
     site: "https://popwebtools.com/",
@@ -553,7 +458,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     listingNote:
       "Present in LaunchHub low-score skip list; still badge-required for its free path.",
   },
-  {
+{
     id: "productwatch",
     name: "ProductWatch",
     site: "https://productwatch.io/",
@@ -563,17 +468,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.productwatch.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
-    id: "saascity",
-    name: "SaaS City",
-    site: "https://saascity.io/",
-    requirement: "required-for-free",
-    onSite:
-      "LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Override `src` with a verified directory asset when you have one.",
-    supplyYourself:
-      "`overrides.saascity.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
-  },
-  {
+{
     id: "saasgrow",
     name: "SaaS Grow",
     site: "https://saasgrow.app/",
@@ -583,17 +478,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.saasgrow.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
-    id: "saastool",
-    name: "SaaS Tool",
-    site: "https://saastool.site/",
-    requirement: "required-for-free",
-    onSite:
-      "LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Override `src` with a verified directory asset when you have one.",
-    supplyYourself:
-      "`overrides.saastool.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
-  },
-  {
+{
     id: "scrolllaunch",
     name: "ScrollLaunch",
     site: "https://scrolllaunch.com/",
@@ -603,7 +488,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.scrolllaunch.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "startuptrusted",
     name: "Startup Trusted",
     site: "https://startuptrusted.com/",
@@ -615,7 +500,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     listingNote:
       "Present in LaunchHub low-score skip list; still badge-required for its free path.",
   },
-  {
+{
     id: "thefreesite",
     name: "The Free Site",
     site: "https://thefreesite.com/",
@@ -625,7 +510,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.thefreesite.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "toolrain",
     name: "ToolRain",
     site: "https://toolrain.com/",
@@ -635,7 +520,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.toolrain.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "toolsnetwork",
     name: "Tools Network",
     site: "https://toolsnetwork.co/",
@@ -645,7 +530,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
     supplyYourself:
       "`overrides.toolsnetwork.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
-  {
+{
     id: "uiuxdeck",
     name: "UI UX Deck",
     site: "https://uiuxdeck.com/",
@@ -654,17 +539,7 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
       "LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Override `src` with a verified directory asset when you have one.",
     supplyYourself:
       "`overrides.uiuxdeck.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
-  },
-  {
-    id: "weekhack",
-    name: "WeekHack",
-    site: "https://weekhack.com/",
-    requirement: "required-for-free",
-    onSite:
-      "LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Override `src` with a verified directory asset when you have one.",
-    supplyYourself:
-      "`overrides.weekhack.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
-  },
+  }
 ] as const satisfies readonly FeaturedBadgeProviderNote[];
 
 export type FeaturedBadgeProviderNoteId = (typeof FEATURED_BADGE_PROVIDER_NOTES)[number]['id'];

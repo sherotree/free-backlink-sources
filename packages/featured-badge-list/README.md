@@ -43,19 +43,19 @@ Supply **your** product listings with `overrides` (explicit fields always win). 
 import {
   DEFAULT_FEATURED_BADGE_IDS,
   FeaturedBadgeRotator,
-  ufindListing,
 } from '@sherotree/featured-badge-list';
-
-const ufind = ufindListing('your-slug');
 
 export function FooterBadges() {
   return (
     <FeaturedBadgeRotator
       ids={[...DEFAULT_FEATURED_BADGE_IDS, 'dangai']}
       overrides={{
-        ufind: { href: ufind.href, src: ufind.src, alt: ufind.alt },
         // Optional: replace the neutral fallback with a verified official badge asset.
-        dangai: { src: 'https://example.com/your-verified-dang-badge.svg', alt: 'Featured on Dang AI' },
+        dangai: {
+          href: 'https://dang.ai/your-listing',
+          src: 'https://example.com/your-verified-dang-badge.svg',
+          alt: 'Featured on Dang AI',
+        },
       }}
     />
   );
@@ -77,20 +77,11 @@ Optional: pass `intervalMs` to change the cadence (still ignored under reduced m
 - `@sherotree/featured-badge-list/rotator` remains a compatible re-export of the same SSR component.
 
 ```tsx
-import { DEFAULT_FEATURED_BADGE_IDS, FeaturedBadgeRotator, ufindListing } from '@sherotree/featured-badge-list';
+import { DEFAULT_FEATURED_BADGE_IDS, FeaturedBadgeRotator } from '@sherotree/featured-badge-list';
 import '@sherotree/featured-badge-list/styles.css';
 
-const ufind = ufindListing('your-slug');
-
 export function SiteBadges() {
-  return (
-    <FeaturedBadgeRotator
-      ids={DEFAULT_FEATURED_BADGE_IDS}
-      overrides={{
-        ufind: { href: ufind.href, src: ufind.src, alt: ufind.alt },
-      }}
-    />
-  );
+  return <FeaturedBadgeRotator ids={DEFAULT_FEATURED_BADGE_IDS} />;
 }
 ```
 
@@ -174,7 +165,6 @@ import {
   peerpushListing,
   scoutforgeListing,
   trylaunchListing,
-  ufindListing,
 } from '@sherotree/featured-badge-list';
 // `/rotator` re-exports the same SSR `FeaturedBadgeRotator` for older imports.
 ```
@@ -191,11 +181,11 @@ import {
 | `FEATURED_BADGE_PROVIDER_NOTES` | notes array | Requirement / usage notes per id |
 | `getFeaturedBadge(id)` | `FeaturedBadgeDefinition \| undefined` | Lookup one catalog entry |
 | `resolveFeaturedBadges(options)` | `FeaturedBadgeItem[]` | Same resolution rules as the components |
-| `peerpushListing` / `scoutforgeListing` / `trylaunchListing` / `ufindListing` | `(slug) => FeaturedBadgeItem` | Optional slug helpers (ufind is in-catalog; others remain as custom-badge builders) |
+| `peerpushListing` / `scoutforgeListing` / `trylaunchListing` | `(slug) => FeaturedBadgeItem` | Optional slug helpers for out-of-catalog custom embeds |
 
 ## All selectable provider keys
 
-Total catalog options: **64** (see `FEATURED_BADGE_IDS`).  
+Total catalog options: **51** (see `FEATURED_BADGE_IDS`).  
 Universe: LaunchHub platforms with `badgeRequired: true` (需要回链), including low-score.  
 Machine-readable markers below (`catalog-id:<id>`) are asserted by unit tests so this README cannot drift from the implementation.
 
@@ -207,17 +197,14 @@ Machine-readable markers below (`catalog-id:<id>`) are asserted by unit tests so
 | <!-- catalog-id:neeed --> `neeed` | Neeed Directory | required for free | badge_required: yes — Neeed Directory badge / footer link |
 | <!-- catalog-id:twelve --> `twelve` | Twelve Tools | required for free | Free listing with badge can go live the same day. Live Visit outbound observed as rel=noopener (no nofollow/ugc) on 2026-11-15 BoreGame listing. |
 | <!-- catalog-id:turbo0 --> `turbo0` | Turbo0 | required for free | Free path requires an on-site badge/backlink (LaunchHub `badgeRequired`). |
-| <!-- catalog-id:ufind --> `ufind` | Ufind.best | required for free | Free launches require a ufind.best badge/backlink for the launch week (badge verified 2026-11-15). Queued listing outbound was rel=nofollow noopener noreferrer. Official terms: st… |
 
 ### Directory / launch embeds
 
 | Key | Name | Requirement | On-site / usage |
 | --- | --- | --- | --- |
 | <!-- catalog-id:launchbuff --> `launchbuff` | LaunchBuff | required for free | Free path requires an on-site badge/backlink (LaunchHub `badgeRequired`). |
-| <!-- catalog-id:launchigniter --> `launchigniter` | LaunchIgniter | required for free | Free path requires an on-site badge/backlink (LaunchHub `badgeRequired`). |
 | <!-- catalog-id:lovableapp --> `lovableapp` | Lovable APP | required for free | Free listing requires a homepage Lovable App badge plus Verify Link (DR must be > 2). This is a hard pre-submit gate, not an optional post-submit dofollow badge; listing dofollow… |
 | <!-- catalog-id:startupfame --> `startupfame` | Startup Fame | required for free | Free path requires a homepage verification badge |
-| <!-- catalog-id:startupfast --> `startupfast` | Startupfa | required for free | Free path requires an on-site badge/backlink (LaunchHub `badgeRequired`). |
 | <!-- catalog-id:sumodir --> `sumodir` | SumoDir | required for free | Two different links: (1) Free listing requires you to place a site badge and a dofollow backlink to SumoDir on your homepage or footer, verified before the form. (2) Official Free… |
 | <!-- catalog-id:yodirectory --> `yodirectory` | yo.directory | required for free | Free plan requires a live website backlink to yo.directory (the listing stays live while the link stays live). Dofollow of that backlink and of the listing link is unconfirmed. Ba… |
 | <!-- catalog-id:aijustbetter --> `aijustbetter` | AI Just Better | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
@@ -228,16 +215,11 @@ Machine-readable markers below (`catalog-id:<id>`) are asserted by unit tests so
 | <!-- catalog-id:firstlook --> `firstlook` | Firstlook | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:gets --> `gets` | Gets | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:mossai --> `mossai` | MossAI | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
-| <!-- catalog-id:productfame --> `productfame` | ProductFame | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
-| <!-- catalog-id:tinyhunt --> `tinyhunt` | Tinyhunt | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:tooldirs --> `tooldirs` | Tooldirs | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
-| <!-- catalog-id:toolpilot --> `toolpilot` | Toolpilot | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:topaihubs --> `topaihubs` | Topaihubs | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
-| <!-- catalog-id:600tools --> `600tools` | 600.tools | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:aidreamhub --> `aidreamhub` | AI Dream Hub | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:aifinderplus --> `aifinderplus` | AI Finder Plus | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:aijet --> `aijet` | AI Jet | required for free | Free plan: badge verification required before listing. |
-| <!-- catalog-id:aitooltrek --> `aitooltrek` | AI Tool Trek | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:aiboom --> `aiboom` | AIBoom Tools | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:aihubs --> `aihubs` | AIHubs | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:allthedles --> `allthedles` | All The DLEs | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
@@ -250,7 +232,6 @@ Machine-readable markers below (`catalog-id:<id>`) are asserted by unit tests so
 | <!-- catalog-id:fwfw --> `fwfw` | FWFW | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:hotools --> `hotools` | HoTools | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:justdirectory --> `justdirectory` | Just Directory | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
-| <!-- catalog-id:justsimple --> `justsimple` | Just Simple Tools | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:launchstreak --> `launchstreak` | Launch Streak | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:launchator --> `launchator` | Launchator | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:launchitfast --> `launchitfast` | Launchit.fast | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
@@ -259,19 +240,15 @@ Machine-readable markers below (`catalog-id:<id>`) are asserted by unit tests so
 | <!-- catalog-id:magicbox --> `magicbox` | MagicBox Tools | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:makeitlast --> `makeitlast` | Makeitla.st | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:mf8 --> `mf8` | MF8 | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
-| <!-- catalog-id:newtool --> `newtool` | NewTool.site | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:popwebtools --> `popwebtools` | Pop Web Tools | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:productwatch --> `productwatch` | ProductWatch | required for free | Continue without a pass -> Launch after 30 days -> Schedule; no payment, no badge. Official '73 DR do-follow' is a platform claim only — live Visit Website had no rel attribute; d… |
-| <!-- catalog-id:saascity --> `saascity` | SaaS City | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:saasgrow --> `saasgrow` | SaaS Grow | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
-| <!-- catalog-id:saastool --> `saastool` | SaaS Tool | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:scrolllaunch --> `scrolllaunch` | ScrollLaunch | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:startuptrusted --> `startuptrusted` | Startup Trusted | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:thefreesite --> `thefreesite` | The Free Site | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:toolrain --> `toolrain` | ToolRain | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:toolsnetwork --> `toolsnetwork` | Tools Network | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:uiuxdeck --> `uiuxdeck` | UI UX Deck | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
-| <!-- catalog-id:weekhack --> `weekhack` | WeekHack | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 
 ### Requirement legend
 
@@ -307,8 +284,9 @@ Badge **images are not vendored** in this package; `src` points at each director
 
 1. Catalog universe is LaunchHub `badgeRequired` only (including low-score). This sync drops providers that are no longer badge-required in the snapshot (`earlyhunt`, `indiehunt`, `hunt0`) and adds newly badge-required directories. Older non-badge-required ids (for example `peerpush`, `scoutforge`, `trylaunch`, `startupbase`) remain out of `FEATURED_BADGE_CATALOG`; slug helpers for some of those providers remain for custom `badges` embeds.
 2. Catalog ids without a verified public badge image render a neutral package fallback image by default. Pass `overrides.src` with a verified official asset when you have one; optionally override `href` for a product listing URL.
-3. `DEFAULT_FEATURED_BADGE_IDS` keeps the remaining official-asset defaults (`fazier`, `neeed`, `twelve`, `turbo0`, `ufind`); `earlyhunt` was removed with no replacement pad.
-4. Republish / redeploy the consumer site after you choose to cut a package release. This sync does not publish npm.
+3. `DEFAULT_FEATURED_BADGE_IDS` keeps the remaining official-asset defaults (`fazier`, `neeed`, `twelve`, `turbo0`).
+4. Curated removals (no longer in catalog): `ufind`, `launchigniter`, `startupfast`, `productfame`, `tinyhunt`, `toolpilot`, `600tools`, `aitooltrek`, `justsimple`, `newtool`, `saascity`, `saastool`, `weekhack`. The `ufindListing` helper was removed with `ufind`.
+5. Republish / redeploy the consumer site after you choose to cut a package release. This sync does not publish npm.
 
 ## Package layout
 

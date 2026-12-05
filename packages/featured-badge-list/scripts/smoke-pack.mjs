@@ -100,7 +100,7 @@ const listHtml = renderToStaticMarkup(
   createElement(FeaturedBadgeList, { ids: DEFAULT_FEATURED_BADGE_IDS }),
 );
 assert.match(listHtml, /fbl-list/);
-assert.match(listHtml, /neeed|twelve|ufind|fazier/);
+assert.match(listHtml, /neeed|twelve|turbo0|fazier/);
 
 const rotatorHtml = renderToStaticMarkup(
   createElement(RootFeaturedBadgeRotator, { ids: DEFAULT_FEATURED_BADGE_IDS }),
@@ -108,7 +108,7 @@ const rotatorHtml = renderToStaticMarkup(
 assert.match(rotatorHtml, /fbl-rotator/);
 assert.match(rotatorHtml, /fbl-rotator--animate/);
 assert.match(rotatorHtml, /@keyframes/);
-assert.match(rotatorHtml, /neeed|twelve|ufind|fazier/);
+assert.match(rotatorHtml, /neeed|twelve|turbo0|fazier/);
 
 const rotatorSource = readFileSync(
   require.resolve('@sherotree/featured-badge-list/rotator'),

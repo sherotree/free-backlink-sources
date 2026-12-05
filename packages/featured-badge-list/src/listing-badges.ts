@@ -54,21 +54,3 @@ export function trylaunchListing(
     height: options.height ?? 53,
   };
 }
-
-/**
- * Build a ufind.best product listing href override (badge image is generic).
- */
-export function ufindListing(
-  slug: string,
-  options: { alt?: string; width?: number; height?: number } = {},
-): FeaturedBadgeItem {
-  const trimmed = slug.trim().replace(/^\/+|\/+$/g, '');
-  return {
-    id: 'ufind',
-    href: `https://ufind.best/products/${trimmed}`,
-    src: 'https://ufind.best/badges/ufind-best-badge-light.svg',
-    alt: options.alt ?? 'Featured on ufind.best',
-    width: options.width ?? 150,
-    height: options.height ?? 44,
-  };
-}
