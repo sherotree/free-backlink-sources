@@ -196,20 +196,20 @@ Machine-readable markers below (`catalog-id:<id>`) are asserted by unit tests so
 | <!-- catalog-id:fazier --> `fazier` | Fazier | required for free | badge_required: yes — Fazier badge / footer backlink on homepage. Free submit also requires your site DR > 0. |
 | <!-- catalog-id:neeed --> `neeed` | Neeed Directory | required for free | badge_required: yes — Neeed Directory badge / footer link |
 | <!-- catalog-id:twelve --> `twelve` | Twelve Tools | required for free | Free listing with badge can go live the same day. Live Visit outbound observed as rel=noopener (no nofollow/ugc) on 2026-11-15 BoreGame listing. |
-| <!-- catalog-id:turbo0 --> `turbo0` | Turbo0 | required for free | Free path requires an on-site badge/backlink (LaunchHub `badgeRequired`). |
+| <!-- catalog-id:turbo0 --> `turbo0` | Turbo0 | required for free | **DR > 10** — Free backlink path requires your site DR > 10. Free path requires an on-site badge/backlink (LaunchHub `badgeRequired`). |
 
 ### Directory / launch embeds
 
 | Key | Name | Requirement | On-site / usage |
 | --- | --- | --- | --- |
 | <!-- catalog-id:launchbuff --> `launchbuff` | LaunchBuff | required for free | Free path requires an on-site badge/backlink (LaunchHub `badgeRequired`). |
-| <!-- catalog-id:lovableapp --> `lovableapp` | Lovable APP | required for free | Free listing requires a homepage Lovable App badge plus Verify Link (DR must be > 2). This is a hard pre-submit gate, not an optional post-submit dofollow badge; listing dofollow… |
-| <!-- catalog-id:startupfame --> `startupfame` | Startup Fame | required for free | Free path requires a homepage verification badge |
+| <!-- catalog-id:lovableapp --> `lovableapp` | Lovable APP | required for free | **DR > 10** — Free backlink path requires your site DR > 10. Free listing requires a homepage Lovable App badge plus Verify Link. Hard pre-submit gate; listing dofollow unconfirmed… |
+| <!-- catalog-id:startupfame --> `startupfame` | Startup Fame | required for free | **DR > 10** — Free backlink path requires your site DR > 10. Free path requires a homepage verification badge |
 | <!-- catalog-id:sumodir --> `sumodir` | SumoDir | required for free | Two different links: (1) Free listing requires you to place a site badge and a dofollow backlink to SumoDir on your homepage or footer, verified before the form. (2) Official Free… |
 | <!-- catalog-id:yodirectory --> `yodirectory` | yo.directory | required for free | Free plan requires a live website backlink to yo.directory (the listing stays live while the link stays live). Dofollow of that backlink and of the listing link is unconfirmed. Ba… |
 | <!-- catalog-id:aijustbetter --> `aijustbetter` | AI Just Better | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
-| <!-- catalog-id:basedtools --> `basedtools` | Basedtools | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
-| <!-- catalog-id:dangai --> `dangai` | Dang AI | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
+| <!-- catalog-id:basedtools --> `basedtools` | Basedtools | required for free | **DR > 10** — Free backlink path requires your site DR > 10. LaunchHub marks `badgeRequired: true`; no official badge image in snapshot (neutral fallback until `overrides.src`). |
+| <!-- catalog-id:dangai --> `dangai` | Dang AI | required for free | **DR > 10** — Free backlink path requires your site DR > 10. LaunchHub marks `badgeRequired: true`; no official badge image in snapshot (neutral fallback until `overrides.src`). |
 | <!-- catalog-id:findalternative --> `findalternative` | FindAlternative | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:firstlook --> `firstlook` | Firstlook | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:gets --> `gets` | Gets | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
@@ -222,11 +222,11 @@ Machine-readable markers below (`catalog-id:<id>`) are asserted by unit tests so
 | <!-- catalog-id:aiboom --> `aiboom` | AIBoom Tools | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:aihubs --> `aihubs` | AIHubs | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:allthedles --> `allthedles` | All The DLEs | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
-| <!-- catalog-id:awesometools --> `awesometools` | Awesome.tools | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
+| <!-- catalog-id:awesometools --> `awesometools` | Awesome.tools | required for free | **DR > 10** — Free backlink path requires your site DR > 10. LaunchHub marks `badgeRequired: true`; no official badge image in snapshot (neutral fallback until `overrides.src`). |
 | <!-- catalog-id:bestserp --> `bestserp` | Best SERP | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:bestsky --> `bestsky` | BestSky Tools | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:dayslaunch --> `dayslaunch` | DaysLaunch | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
-| <!-- catalog-id:devhub --> `devhub` | DevHub.best | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
+| <!-- catalog-id:devhub --> `devhub` | DevHub.best | required for free | **DR > 10** — Free backlink path requires your site DR > 10. LaunchHub marks `badgeRequired: true`; no official badge image in snapshot (neutral fallback until `overrides.src`). |
 | <!-- catalog-id:dofollowtools --> `dofollowtools` | Dofollow.tools | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:fwfw --> `fwfw` | FWFW | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:hotools --> `hotools` | HoTools | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
@@ -253,6 +253,20 @@ Machine-readable markers below (`catalog-id:<id>`) are asserted by unit tests so
 | required for free | Free listing/launch path expects this badge or an equivalent qualifying backlink (`badgeRequired`) |
 | conditional | Only some free options require a badge (see row notes) |
 | optional reciprocal | Useful reciprocal embed; not asserted here as a universal free-path gate |
+
+### Site DR > 10 backlink gate
+
+These free paths expect **your site Ahrefs DR > 10** for the required on-site badge/backlink (documentation-only note; not enforced by this package):
+
+| Key | Site |
+| --- | --- |
+| `turbo0` | https://turbo0.com/ |
+| `lovableapp` | https://lovableapp.org/ |
+| `startupfame` | https://startupfa.me/ |
+| `basedtools` | https://basedtools.ai/ |
+| `dangai` | https://dang.ai/ |
+| `awesometools` | https://awesome.tools/ |
+| `devhub` | https://devhub.best/ |
 
 ## Styling
 
