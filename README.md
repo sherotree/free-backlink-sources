@@ -273,6 +273,7 @@ Submit without paying.
 | [YooMark](https://yoomark.com/) | Media | 50 | 87 | 21 | Free | Conditional | No | [Submit](https://yoomark.com/) |
 | [Startup88](https://startup88.com/) | Launch | 24 | 291 | 21 | Free | Conditional | No | [Submit](https://startup88.typeform.com/to/CRjWqM) |
 | [ProductCool](https://productcool.com/) | Tools | 15 | 274 | 20 | Free | Conditional | No | [Submit](https://productcool.com/) |
+| [MeetNewAI](https://meetnewai.com/) | AI | — | — | — | Free | Conditional | No | [Submit](https://meetnewai.com/submit) |
 
 ## Freemium (17)
 
