@@ -144,16 +144,6 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
       "`overrides.dangai.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
 {
-    id: "dokeyai",
-    name: "DokeyAI",
-    site: "https://dokeyai.com/",
-    requirement: "required-for-free",
-    onSite:
-      "Free pack: add the partner footer link, then the site can be approved. Review is described as about 48 hours. No official badge image URL is in the LaunchHub snapshot, so the catalog ships a neutral package fallback image (not an official DokeyAI badge) until you override `src`.",
-    supplyYourself:
-      "`overrides.dokeyai.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
-  },
-{
     id: "findalternative",
     name: "FindAlternative",
     site: "https://findalternative.to/",
@@ -415,36 +405,6 @@ export const FEATURED_BADGE_PROVIDER_NOTES = [
       "LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Override `src` with a verified directory asset when you have one.",
     supplyYourself:
       "`overrides.listyourproject.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
-  },
-{
-    id: "magicbox",
-    name: "MagicBox Tools",
-    site: "https://magicbox.tools/",
-    requirement: "required-for-free",
-    onSite:
-      "LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Override `src` with a verified directory asset when you have one.",
-    supplyYourself:
-      "`overrides.magicbox.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
-  },
-{
-    id: "makeitlast",
-    name: "Makeitla.st",
-    site: "https://makeitla.st/",
-    requirement: "required-for-free",
-    onSite:
-      "LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Override `src` with a verified directory asset when you have one.",
-    supplyYourself:
-      "`overrides.makeitlast.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
-  },
-{
-    id: "mf8",
-    name: "MF8",
-    site: "https://mf8.biz/",
-    requirement: "required-for-free",
-    onSite:
-      "LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Override `src` with a verified directory asset when you have one.",
-    supplyYourself:
-      "`overrides.mf8.src` with a verified official badge URL, and optionally `href` for a product listing. Until then the generic package badge renders.",
   },
 {
     id: "popwebtools",

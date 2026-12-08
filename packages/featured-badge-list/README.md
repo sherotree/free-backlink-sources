@@ -185,7 +185,7 @@ import {
 
 ## All selectable provider keys
 
-Total catalog options: **51** (see `FEATURED_BADGE_IDS`).  
+Total catalog options: **47** (see `FEATURED_BADGE_IDS`).  
 Universe: LaunchHub platforms with `badgeRequired: true` (需要回链), including low-score.  
 Machine-readable markers below (`catalog-id:<id>`) are asserted by unit tests so this README cannot drift from the implementation.
 
@@ -210,7 +210,6 @@ Machine-readable markers below (`catalog-id:<id>`) are asserted by unit tests so
 | <!-- catalog-id:aijustbetter --> `aijustbetter` | AI Just Better | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:basedtools --> `basedtools` | Basedtools | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:dangai --> `dangai` | Dang AI | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
-| <!-- catalog-id:dokeyai --> `dokeyai` | DokeyAI | required for free | Free pack: add the partner footer link, then the site can be approved. Review is described as about 48 hours. No official badge image URL is in the LaunchHub snapshot, so the cata… |
 | <!-- catalog-id:findalternative --> `findalternative` | FindAlternative | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:firstlook --> `firstlook` | Firstlook | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:gets --> `gets` | Gets | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
@@ -237,9 +236,6 @@ Machine-readable markers below (`catalog-id:<id>`) are asserted by unit tests so
 | <!-- catalog-id:launchitfast --> `launchitfast` | Launchit.fast | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:launchtory --> `launchtory` | Launchtory | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:listyourproject --> `listyourproject` | List Your Project | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
-| <!-- catalog-id:magicbox --> `magicbox` | MagicBox Tools | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
-| <!-- catalog-id:makeitlast --> `makeitlast` | Makeitla.st | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
-| <!-- catalog-id:mf8 --> `mf8` | MF8 | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:popwebtools --> `popwebtools` | Pop Web Tools | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
 | <!-- catalog-id:productwatch --> `productwatch` | ProductWatch | required for free | Continue without a pass -> Launch after 30 days -> Schedule; no payment, no badge. Official '73 DR do-follow' is a platform claim only — live Visit Website had no rel attribute; d… |
 | <!-- catalog-id:saasgrow --> `saasgrow` | SaaS Grow | required for free | LaunchHub marks `badgeRequired: true`, but this snapshot has no official badge image URL. The catalog ships a neutral package fallback image (not an official provider badge). Over… |
@@ -285,7 +281,7 @@ Badge **images are not vendored** in this package; `src` points at each director
 1. Catalog universe is LaunchHub `badgeRequired` only (including low-score). This sync drops providers that are no longer badge-required in the snapshot (`earlyhunt`, `indiehunt`, `hunt0`) and adds newly badge-required directories. Older non-badge-required ids (for example `peerpush`, `scoutforge`, `trylaunch`, `startupbase`) remain out of `FEATURED_BADGE_CATALOG`; slug helpers for some of those providers remain for custom `badges` embeds.
 2. Catalog ids without a verified public badge image render a neutral package fallback image by default. Pass `overrides.src` with a verified official asset when you have one; optionally override `href` for a product listing URL.
 3. `DEFAULT_FEATURED_BADGE_IDS` keeps the remaining official-asset defaults (`fazier`, `neeed`, `twelve`, `turbo0`).
-4. Curated removals (no longer in catalog): `ufind`, `launchigniter`, `startupfast`, `productfame`, `tinyhunt`, `toolpilot`, `600tools`, `aitooltrek`, `justsimple`, `newtool`, `saascity`, `saastool`, `weekhack`. The `ufindListing` helper was removed with `ufind`.
+4. Curated removals (no longer in catalog): `ufind`, `launchigniter`, `startupfast`, `productfame`, `tinyhunt`, `toolpilot`, `600tools`, `aitooltrek`, `justsimple`, `newtool`, `saascity`, `saastool`, `weekhack`, `dokeyai`, `magicbox`, `makeitlast`, `mf8`. The `ufindListing` helper was removed with `ufind`.
 5. Republish / redeploy the consumer site after you choose to cut a package release. This sync does not publish npm.
 
 ## Package layout

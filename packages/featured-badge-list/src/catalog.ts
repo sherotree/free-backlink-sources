@@ -126,16 +126,6 @@ export const FEATURED_BADGE_CATALOG = [
     usesDefaultBadgeImage: true,
   },
 {
-    id: "dokeyai",
-    href: "https://dokeyai.com/",
-    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
-    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
-    alt: "Directory link: DokeyAI (generic badge)",
-    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
-    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
-    usesDefaultBadgeImage: true,
-  },
-{
     id: "findalternative",
     href: "https://findalternative.to/",
     // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
@@ -391,36 +381,6 @@ export const FEATURED_BADGE_CATALOG = [
     // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
     src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
     alt: "Directory link: List Your Project (generic badge)",
-    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
-    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
-    usesDefaultBadgeImage: true,
-  },
-{
-    id: "magicbox",
-    href: "https://magicbox.tools/",
-    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
-    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
-    alt: "Directory link: MagicBox Tools (generic badge)",
-    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
-    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
-    usesDefaultBadgeImage: true,
-  },
-{
-    id: "makeitlast",
-    href: "https://makeitla.st/",
-    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
-    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
-    alt: "Directory link: Makeitla.st (generic badge)",
-    width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
-    height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
-    usesDefaultBadgeImage: true,
-  },
-{
-    id: "mf8",
-    href: "https://mf8.biz/",
-    // No official badge image in LaunchHub — neutral package fallback (not a provider badge).
-    src: DEFAULT_FEATURED_BADGE_IMAGE_SRC,
-    alt: "Directory link: MF8 (generic badge)",
     width: DEFAULT_FEATURED_BADGE_IMAGE_WIDTH,
     height: DEFAULT_FEATURED_BADGE_IMAGE_HEIGHT,
     usesDefaultBadgeImage: true,

@@ -31,7 +31,7 @@ function serializedBadgeFields(items: { href: string; src: string; alt: string }
 describe('cross-product safety (no silent foreign listing leak)', () => {
   it('keeps LISTING_REQUIRED_BADGE_IDS empty while default-image ids render', () => {
     expect(LISTING_REQUIRED_BADGE_IDS).toEqual([]);
-    expect(DEFAULT_BADGE_IMAGE_IDS).toHaveLength(42);
+    expect(DEFAULT_BADGE_IMAGE_IDS).toHaveLength(38);
   });
 
   it('keeps default catalog free of reference-product listing URLs / alt text', () => {
@@ -43,7 +43,7 @@ describe('cross-product safety (no silent foreign listing leak)', () => {
 
   it('full catalog resolve never emits foreign product listings', () => {
     const resolved = resolveFeaturedBadges({ ids: FEATURED_BADGE_IDS });
-    expect(resolved).toHaveLength(51);
+    expect(resolved).toHaveLength(47);
     const blob = serializedBadgeFields(resolved);
     for (const marker of FOREIGN_PRODUCT_MARKERS) {
       expect(blob.toLowerCase()).not.toContain(marker.toLowerCase());
@@ -83,12 +83,12 @@ describe('cross-product safety (no silent foreign listing leak)', () => {
     expect(plain.find(badge => badge.id === 'dangai')?.src).toBe(DEFAULT_FEATURED_BADGE_IMAGE_SRC);
   });
 
-  it('SSR rotator markup keeps every resolved <a>+<img> for all 51 catalog ids', () => {
+  it('SSR rotator markup keeps every resolved <a>+<img> for all 47 catalog ids', () => {
     const { container } = render(<FeaturedBadgeRotator ids={FEATURED_BADGE_IDS} />);
 
     const anchors = [...container.querySelectorAll('a.fbl-rotator__link')];
-    expect(anchors).toHaveLength(51);
-    expect(container.querySelectorAll('img.fbl-rotator__img')).toHaveLength(51);
+    expect(anchors).toHaveLength(47);
+    expect(container.querySelectorAll('img.fbl-rotator__img')).toHaveLength(47);
     expect(container.querySelector('ul.fbl-rotator')).toBeTruthy();
   });
 
