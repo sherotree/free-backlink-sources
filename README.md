@@ -74,6 +74,7 @@ Submit without paying.
 | [Fazier](https://fazier.com/) | Launch | 84 | 6K | 69 | Free | Yes | Yes | [Submit](https://fazier.com/submit) |
 | [Bear Blog](https://bearblog.dev/) | Media | 83 | 5K | 68 | Free | Yes | No | [Submit](https://bearblog.dev/) |
 | [TinyLaunch](https://www.tinylaunch.com/) (tinylaun.ch redirects) | Launch | 74 | 24K | 68 | Free | Yes | No | [Submit](https://www.tinylaunch.com/submit) |
+| [RankInPublic](https://rankinpublic.xyz/) | Launch | 55 | — | — | Free | Yes | No | [Submit / Agent API](https://rankinpublic.xyz/api/agent/submit) |
 | [AI Agents Directory](https://aiagentsdirectory.com/) | AI | 75 | 15K | 67 | Free | Yes | No | [Submit](https://aiagentsdirectory.com/) |
 | [Twelve Tools](https://twelve.tools/) | Tools | 83 | 3K | 66 | Free | Yes | Yes | [Submit](https://twelve.tools/submit) |
 | [Sideprojectors](https://sideprojectors.com/) | Tools | 72 | 14K | 66 | Free | Yes | No | [Submit](https://sideprojectors.com/) |
