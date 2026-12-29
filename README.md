@@ -104,6 +104,7 @@ Submit without paying.
 | [AlternativeTo](https://alternativeto.net/) | SaaS | 81 | 703K | 54 | Free | Nofollow | No | [Submit](https://alternativeto.net/manage/new/) |
 | [Softwaresuggest](https://softwaresuggest.com/) | SaaS | 78 | 885K | 54 | Free | Conditional | No | [Submit](https://softwaresuggest.com/) |
 | [Max for Live](https://maxforlive.com/) | Tools | 68 | 1.5M | 54 | Free | Conditional | No | [Submit](https://maxforlive.com/) |
+| [RankInPublic](https://rankinpublic.xyz/) | Launch | 55 | 25K | 82 | Free | Yes | Optional | [Submit](https://rankinpublic.xyz/launch) |
 | [Saaspo](https://saaspo.com/) | SaaS | 55 | 6K | 54 | Free | Yes | No | [Submit](https://saaspo.com/) |
 | [Velog](https://velog.io/) | Media | 77 | 700K | 53 | Free | Conditional | No | [Submit](https://velog.io/) |
 | [Chrome Stats](https://chrome-stats.com/) | Tools | 69 | 841K | 53 | Free | Conditional | No | [Submit](https://chrome-stats.com/) |
