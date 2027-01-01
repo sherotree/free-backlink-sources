@@ -67,6 +67,7 @@ Submit without paying.
 | [Hashnode](https://hashnode.com/) | Media | 83 | 752K | 83 | Free | Yes | No | [Submit](https://hashnode.com/) |
 | [Telegra.ph](https://telegra.ph/) | Media | 88 | 48K | 77 | Free | Yes | No | [Submit](https://telegra.ph/) |
 | [SaaSHub](https://www.saashub.com/) | SaaS | 80 | 175K | 77 | Free | Yes | No | [Submit](https://www.saashub.com/services/submit) |
+| [AffiliList](https://www.affililist.com/submit) | SaaS / Affiliate | 30+ | Growing | SaaS Affiliate Directory | Paid ($39 one-time) | Dofollow | SaaS Affiliate Directory | [Submit](https://www.affililist.com/submit) |
 | [Peerlist](https://peerlist.io/) | Community | 78 | 205K | 77 | Free | Yes | No | [Submit](https://peerlist.io/user/projects/add-project) |
 | [Alternative](https://alternative.me/) | Tools | 76 | 179K | 76 | Free | Yes | No | [Submit](https://alternative.me/) |
 | [StackShare](https://stackshare.io/) | Tools | 78 | 93K | 74 | Free | Yes | No | [Submit](https://stackshare.io/) |
